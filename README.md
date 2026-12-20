@@ -29,7 +29,10 @@ Predicts house sale prices from 79 characteristics (size, quality, location, age
 - One town (Ames, Iowa), sales from 2006 to 2010.
 
 ## How to run
+Requires **Python 3.12+** (tested on Python 3.14). Create a virtual environment and install the pinned packages:
 ```
+python -m venv .venv
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
 Then open `house_prices.ipynb` and run all cells (a few minutes).

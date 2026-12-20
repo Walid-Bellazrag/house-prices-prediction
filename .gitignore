@@ -1,5 +1,6 @@
 data/
 submission.csv
 .venv/
+.vscode/
 .ipynb_checkpoints/
 __pycache__/
